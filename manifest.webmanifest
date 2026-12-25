@@ -1,0 +1,28 @@
+{
+  "name": "Sky Rush 3D - Roll Beyond the Clouds",
+  "short_name": "Sky Rush 3D",
+  "description": "Roll a beautiful 3D ball across floating sky platforms, dodge dangerous traps, jump over gaps, collect coins and diamonds, unlock different balls and trails, and complete increasingly difficult levels.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#071636",
+  "theme_color": "#0b1e51",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
